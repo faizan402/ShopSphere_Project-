@@ -1,0 +1,61 @@
+product_id,product_name,category,unit_price,unit_cost,launch_date,stock_qty
+1,Books_Product_01,Books,2999.0,1576.72,2025-04-12,206
+2,Fashion_Product_02,Fashion,1999.0,1309.02,2025-08-03,214
+3,Electronics_Product_03,Electronics,7999.0,4886.83,2024-10-04,171
+4,Sports_Product_04,Sports,2999.0,1711.22,2024-02-06,34
+5,Books_Product_05,Books,1499.0,931.99,2024-10-13,151
+6,Books_Product_06,Books,799.0,483.36,2024-10-30,91
+7,Fashion_Product_07,Fashion,4999.0,3044.48,2024-07-15,45
+8,Electronics_Product_08,Electronics,2999.0,1742.23,2025-04-20,237
+9,Books_Product_09,Books,2999.0,1929.89,2025-07-03,192
+10,Home_Product_10,Home & Kitchen,999.0,661.39,2025-07-30,212
+11,Books_Product_11,Books,1499.0,1129.49,2025-01-26,138
+12,Sports_Product_12,Sports,1999.0,1389.69,2024-02-13,72
+13,Electronics_Product_13,Electronics,499.0,273.86,2025-03-16,149
+14,Sports_Product_14,Sports,2999.0,2317.16,2025-07-05,33
+15,Electronics_Product_15,Electronics,12999.0,6659.81,2025-01-03,155
+16,Home_Product_16,Home & Kitchen,4999.0,2543.13,2024-11-09,233
+17,Sports_Product_17,Sports,4999.0,4029.29,2024-03-23,42
+18,Beauty_Product_18,Beauty,7999.0,5454.13,2024-09-24,195
+19,Books_Product_19,Books,12999.0,10420.64,2025-04-22,22
+20,Home_Product_20,Home & Kitchen,799.0,543.82,2024-01-31,23
+21,Electronics_Product_21,Electronics,1999.0,1075.94,2025-01-04,32
+22,Sports_Product_22,Sports,1999.0,1348.58,2024-10-12,116
+23,Books_Product_23,Books,2999.0,2218.46,2024-11-09,230
+24,Home_Product_24,Home & Kitchen,4999.0,3236.01,2024-05-21,149
+25,Electronics_Product_25,Electronics,499.0,259.83,2025-07-12,196
+26,Beauty_Product_26,Beauty,499.0,254.4,2024-10-19,164
+27,Beauty_Product_27,Beauty,4999.0,3715.6,2024-09-08,52
+28,Electronics_Product_28,Electronics,2999.0,1779.72,2025-03-18,224
+29,Beauty_Product_29,Beauty,7999.0,4575.28,2025-04-02,198
+30,Home_Product_30,Home & Kitchen,999.0,586.32,2024-07-06,39
+31,Books_Product_31,Books,12999.0,10376.89,2024-03-29,138
+32,Beauty_Product_32,Beauty,1499.0,914.88,2024-03-17,182
+33,Books_Product_33,Books,499.0,398.35,2024-11-27,90
+34,Fashion_Product_34,Fashion,4999.0,3214.29,2024-03-24,94
+35,Beauty_Product_35,Beauty,2999.0,2171.39,2025-08-14,211
+36,Fashion_Product_36,Fashion,12999.0,6763.16,2024-06-11,212
+37,Books_Product_37,Books,7999.0,4171.11,2025-01-17,119
+38,Sports_Product_38,Sports,1999.0,1425.83,2024-11-22,3
+39,Books_Product_39,Books,299.0,227.43,2024-09-29,107
+40,Home_Product_40,Home & Kitchen,799.0,508.09,2024-07-08,110
+41,Sports_Product_41,Sports,299.0,236.89,2024-06-30,184
+42,Sports_Product_42,Sports,4999.0,2587.48,2024-08-22,249
+43,Beauty_Product_43,Beauty,299.0,172.38,2025-06-11,194
+44,Beauty_Product_44,Beauty,7999.0,4128.94,2025-02-03,249
+45,Beauty_Product_45,Beauty,299.0,209.61,2025-02-03,155
+46,Books_Product_46,Books,299.0,234.71,2025-06-02,7
+47,Sports_Product_47,Sports,799.0,422.37,2024-05-24,213
+48,Home_Product_48,Home & Kitchen,4999.0,2736.4,2024-01-09,227
+49,Home_Product_49,Home & Kitchen,799.0,393.34,2025-01-28,1
+50,Fashion_Product_50,Fashion,299.0,148.77,2025-05-06,151
+51,Electronics_Product_51,Electronics,12999.0,7293.84,2025-04-25,71
+52,Home_Product_52,Home & Kitchen,7999.0,3995.17,2025-02-05,200
+53,Beauty_Product_53,Beauty,12999.0,9651.98,2025-07-10,211
+54,Fashion_Product_54,Fashion,2999.0,2293.97,2024-09-24,10
+55,Beauty_Product_55,Beauty,1499.0,783.19,2024-05-01,174
+56,Sports_Product_56,Sports,1999.0,1465.99,2024-11-24,157
+57,Sports_Product_57,Sports,299.0,159.3,2025-05-25,203
+58,Books_Product_58,Books,4999.0,2727.62,2024-01-10,67
+59,Beauty_Product_59,Beauty,299.0,243.17,2025-03-01,187
+60,Home_Product_60,Home & Kitchen,2999.0,1495.09,2024-02-12,154

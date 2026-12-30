@@ -1,0 +1,113 @@
+return_id,order_item_id,return_date,return_reason
+1,117,2026-07-23,Wrong item
+2,118,2026-07-27,Wrong item
+3,120,2026-07-23,Changed mind
+4,125,2025-04-17,Changed mind
+5,126,2025-04-22,Changed mind
+6,127,2025-04-19,Not as described
+7,144,2026-05-19,Damaged
+8,163,2025-01-19,Changed mind
+9,164,2025-02-03,Changed mind
+10,166,2025-01-31,Changed mind
+11,168,2026-08-18,Damaged
+12,187,2026-07-09,Damaged
+13,188,2026-07-05,Damaged
+14,189,2026-12-09,Changed mind
+15,190,2026-11-28,Damaged
+16,325,2025-04-19,Changed mind
+17,326,2025-05-01,Not as described
+18,339,2026-07-20,Wrong item
+19,340,2026-07-13,Changed mind
+20,342,2026-07-07,Wrong item
+21,420,2025-05-20,Damaged
+22,453,2026-04-06,Damaged
+23,476,2025-09-22,Changed mind
+24,611,2025-11-08,Changed mind
+25,612,2025-11-05,Wrong item
+26,614,2025-11-04,Not as described
+27,622,2025-08-17,Not as described
+28,671,2025-04-27,Changed mind
+29,779,2025-11-01,Wrong item
+30,780,2025-10-23,Damaged
+31,856,2026-11-26,Not as described
+32,871,2026-02-23,Damaged
+33,872,2026-03-08,Wrong item
+34,971,2025-12-08,Damaged
+35,973,2025-12-03,Not as described
+36,1090,2025-06-12,Wrong item
+37,1091,2025-06-10,Changed mind
+38,1092,2025-06-28,Not as described
+39,1097,2026-10-09,Wrong item
+40,1099,2026-10-12,Not as described
+41,1385,2025-12-03,Damaged
+42,1386,2025-12-12,Damaged
+43,1432,2026-07-15,Changed mind
+44,1434,2026-07-29,Wrong item
+45,1452,2026-05-20,Changed mind
+46,1520,2025-03-15,Damaged
+47,1525,2025-02-20,Not as described
+48,1549,2025-11-15,Not as described
+49,1550,2025-11-05,Wrong item
+50,1599,2026-01-08,Wrong item
+51,1600,2026-01-12,Damaged
+52,1606,2025-03-07,Wrong item
+53,1609,2025-03-01,Not as described
+54,1719,2025-05-06,Changed mind
+55,1720,2025-05-13,Changed mind
+56,1721,2025-05-04,Not as described
+57,1821,2026-04-07,Changed mind
+58,1913,2026-08-16,Damaged
+59,1917,2025-10-09,Changed mind
+60,2096,2026-06-26,Wrong item
+61,2098,2026-06-19,Changed mind
+62,2112,2026-02-08,Wrong item
+63,2113,2026-02-01,Wrong item
+64,2123,2026-07-11,Not as described
+65,2124,2026-06-30,Wrong item
+66,2182,2026-09-27,Not as described
+67,2183,2026-10-02,Changed mind
+68,2185,2026-09-26,Damaged
+69,2227,2025-08-07,Not as described
+70,2228,2025-08-12,Wrong item
+71,2284,2026-04-05,Wrong item
+72,2285,2026-04-04,Not as described
+73,2286,2026-04-03,Not as described
+74,2287,2026-04-03,Wrong item
+75,2347,2026-01-13,Changed mind
+76,2350,2026-01-25,Damaged
+77,2430,2025-03-02,Not as described
+78,2496,2025-11-07,Damaged
+79,2497,2025-11-13,Damaged
+80,2538,2025-02-05,Wrong item
+81,2564,2025-07-09,Damaged
+82,2565,2025-07-13,Damaged
+83,2671,2026-01-21,Not as described
+84,2672,2026-01-21,Not as described
+85,2684,2025-10-10,Not as described
+86,2685,2025-10-08,Damaged
+87,2687,2025-10-03,Wrong item
+88,2802,2026-11-15,Changed mind
+89,2803,2026-11-13,Damaged
+90,2804,2026-10-28,Changed mind
+91,2805,2026-11-10,Damaged
+92,2813,2026-05-24,Changed mind
+93,2814,2026-05-24,Not as described
+94,2817,2026-06-13,Not as described
+95,2818,2026-06-12,Damaged
+96,2830,2026-10-11,Changed mind
+97,2966,2026-12-02,Not as described
+98,3036,2026-07-12,Changed mind
+99,3129,2025-02-13,Not as described
+100,3130,2025-02-06,Damaged
+101,3173,2025-02-02,Not as described
+102,3350,2026-04-07,Changed mind
+103,3351,2026-04-06,Not as described
+104,3352,2026-04-05,Damaged
+105,3384,2025-10-18,Damaged
+106,3390,2026-07-02,Not as described
+107,3391,2026-06-17,Damaged
+108,3398,2026-03-23,Not as described
+109,3439,2025-05-01,Changed mind
+110,3440,2025-05-05,Changed mind
+111,3630,2025-04-20,Changed mind
+112,3631,2025-04-15,Damaged
